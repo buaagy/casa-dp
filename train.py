@@ -2,6 +2,8 @@
 Usage:
 Training:
 python train.py --config-name=train_diffusion_lowdim_workspace
+根据输入的config-name,自动调用如下配置文件:
+diffusion_policy/config/train_diffusion_lowdim_workspace.yaml
 """
 
 import sys
